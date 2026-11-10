@@ -32,17 +32,23 @@ The repository is intentionally **Markdown-only**: explanations, SQL snippets, t
 
 ## How to use the snippets
 
-SQL blocks are intended to be copied into SQL Developer or SQL*Plus after checking the surrounding explanation. Commands marked **template** contain placeholders and must be adapted. The reports are the source for the exercises; where an exact command or column definition is not legible in the report, this repository says so rather than pretending it is exact.
+SQL blocks are intended to be copied into SQL Developer or SQL*Plus after checking the surrounding explanation. Commands marked **template** contain placeholders and must be adapted.
 
-## Suggested workflow
+The reports are the source for the exercises; where an exact command or column definition is not legible in the report, this repository says so rather than pretending it is exact.
+
+## Getting started
+
+Clone the repository:
 
 ```bash
-git clone <YOUR-REPOSITORY-URL>
-cd bddr-bddr-labs
+git clone https://github.com/TheAbdouIlyes/BDDR-Practical-Works.git
+cd BDDR-Practical-Works
 ```
 
 Read the setup guide, then open the TP files in order. Keep your own experiment notes in Markdown and commit them with descriptive messages.
 
 ## Scope and attribution
 
-The documentation is based on the three BDDR practical-work reports supplied for this project. The reports identify the author as Madani Abderrahmane Ilyes, Group 03. This repository reorganizes their subject matter into readable Markdown documentation; it does not include the original report PDFs.
+The documentation is based on the three BDDR practical-work reports supplied for this project. The reports identify the author as Madani Abderrahmane Ilyes, Group 03.
+
+This repository reorganizes their subject matter into readable Markdown documentation; it does not include the original report PDFs.
